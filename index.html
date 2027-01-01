@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,10 +10,26 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <video src="https://wesbount1.github.io/xdokpana.github.io/video.mp4" class="video" controls></video>
+
     <h1 class="xdokpana">xd ok pana</h1>
+
+    <video src="video.mp4" class="video" controls></video>
+
+    <!-- Enlace de respaldo por si el navegador bloquea la descarga automática -->
+    <a id="enlaceDescarga" href="video.mp4" download="xd-ok-pana-rap.mp4" class="boton-descarga">
+        Descargar video
+    </a>
+
     <div class="centrar">
         <img src="https://media1.tenor.com/m/Sff_JqnyGHgAAAAd/xd-ok-pana.gif" alt="xd">
     </div>
+
+    <script>
+        window.addEventListener('load', () => {
+            const enlace = document.getElementById('enlaceDescarga');
+            enlace.click();
+        });
+    </script>
+
 </body>
 </html>
