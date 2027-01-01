@@ -1,0 +1,28 @@
+body {
+    background-image: url("ab67616d0000b273b7e535c821beebecb4fcdf7e.jpg");
+    margin: 0;
+    min-height: 100vh; /* Ocupa el 100% del alto de la pantalla */
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+}
+
+.xdokpana {
+    text-align: center;
+    color: blue;
+    font-size: 10cm;
+    font-family: "Oswald", sans-serif;
+}
+
+.centrar {
+    text-align: center;
+    width: 50cm;
+    height: 30cm;
+}
+
+.video {
+  max-width: 90%;   /* Evita que toque los bordes en pantallas pequeñas */
+  max-height: 90vh; /* Evita que sea más alto que la pantalla */
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
